@@ -24,3 +24,21 @@ Dentro da pasta, execute o arquivo "Main.py" com o comando `python3 main.py`
 ATENÇÃO: Na primeira execução, o sistema vai gerar um banco de dados SQlite3, encerrar o processo antes de finalizar pode causar problemas de Execução!
 ![2024-07-23_21h57_35](https://github.com/user-attachments/assets/5081bbf0-76f2-4c77-9ed9-4729a07a26eb)
 
+## Cadastrando a Guilda e os Serviços
+Após iniciar o bot e convida-lo para a Guilda(Nome usado pelo discord para se referir aos servidores), será necessário cadastrar o id da Guilda. Para isso usaremos o comando [`=ds_cad`](google.com)
+![Captura de tela 2024-07-23 221201](https://github.com/user-attachments/assets/5176d7cc-af30-46fb-95a2-f3520e388785)
+
+Esse comando vai cadastrar o servidor no Banco, isso foi projetado para filtragem da lista de Serviços do comando `=lst` e, futuramente, será optimizado para restringir completamente qualquer tentativa de gerenciar um servidor de outra Guilda.
+
+Uma vez cadastrada a Guilda, agora vamos cadastrar os serviços, utilizando o comando [`=gs_cad`](google.com)
+
+![Captura de tela 2024-07-23 225518](https://github.com/user-attachments/assets/241a912d-f4ac-4681-9b8d-d22e74d0ed13)
+
+## Reiniciando os serviços:
+Podemos cadastrados poderão ser consultados com o comando [`=lst`](google.com)
+
+![image](https://github.com/user-attachments/assets/55d292f6-6791-45c8-9515-637ac60541ee)
+
+Com o nome do serviço em mãos, o utilizaremos o comando [`=gsv`](google.com) executar os procedimentos no serviço
+
+![Captura de tela 2024-07-23 230202](https://github.com/user-attachments/assets/91119a00-f9c8-46f6-a694-fad88b365695)
